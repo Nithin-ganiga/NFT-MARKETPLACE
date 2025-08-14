@@ -14,7 +14,7 @@
 
 Clone the repository:
 ```bash
-git clone https://github.com/Suhas-30/NFT_Marketplace.git
+git clone https://github.com/Nithin-ganiga/NFT_Marketplace.git
 cd NFT_Marketplace
 
 npm install
